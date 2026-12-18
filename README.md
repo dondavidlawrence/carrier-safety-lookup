@@ -1,5 +1,7 @@
 # Carrier Safety Lookup
 
+**[Try the demo](https://donalddlawrence.com/carrier-safety-demo.html)** — Compares fictional carrier records for due diligence. Not a live lookup or DOT safety rating.
+
 Type a USDOT number and get a one-page safety screen for that motor carrier: out-of-service rates against the national average, crashes, safety rating, registration upkeep and any out-of-service orders, with each red flag explained in plain words. It reads FMCSA's public data directly, so it needs no account and no paid data feed.
 
 ```
