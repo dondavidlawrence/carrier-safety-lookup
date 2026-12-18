@@ -1,0 +1,18 @@
+[project]
+name = "carrier-safety-lookup"
+version = "0.1.0"
+description = "Flag motor carrier safety risk from FMCSA's public data"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Donald Lawrence" }]
+dependencies = []
+
+[project.scripts]
+carrier-safety = "carrier_safety.__main__:main"
+
+[tool.setuptools]
+packages = ["carrier_safety"]
+
+[tool.setuptools.package-data]
+carrier_safety = ["sample_data.json"]
