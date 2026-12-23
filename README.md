@@ -141,3 +141,5 @@ scripts/        sample data generator
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+<img width="1348" height="926" alt="clipboard" src="https://github.com/user-attachments/assets/fd2f09bd-d193-4fa9-b0c4-aa148b811b51" />
