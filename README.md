@@ -2,6 +2,10 @@
 
 **[Try the demo](https://donalddlawrence.com/carrier-safety-demo.html)** — Compares fictional carrier records for due diligence. Not a live lookup or DOT safety rating.
 
+![Carrier safety demo screenshot: fictional Example Haulers sample, out-of-service rates and review flags.](docs/live-demo-screenshot-2026-12-22.jpg)
+
+*Live demo screenshot: fictional carrier sample; not a live lookup or actual carrier safety rating.*
+
 Type a USDOT number and get a one-page safety screen for that motor carrier: out-of-service rates against the national average, crashes, safety rating, registration upkeep and any out-of-service orders, with each red flag explained in plain words. It reads FMCSA's public data directly, so it needs no account and no paid data feed.
 
 ```
@@ -141,5 +145,3 @@ scripts/        sample data generator
 ## License
 
 MIT. See [LICENSE](LICENSE).
-
-<img width="1348" height="926" alt="clipboard" src="https://github.com/user-attachments/assets/fd2f09bd-d193-4fa9-b0c4-aa148b811b51" />
