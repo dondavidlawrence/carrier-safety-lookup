@@ -4,6 +4,8 @@
 
 **[Try the fictional due-diligence and pickup demo](https://donalddlawrence.com/carrier-safety-demo.html)** — Two fictional carrier records and pickup scenarios for training. Not a live lookup or DOT safety rating.
 
+**Browser demo update (Dec. 28, 2026):** The fictional pickup exercise now distinguishes tractor and trailer plate/VIN checks. An unverified equipment mismatch pauses release for human review; an independently verified substitution is ready for a human release decision, not automatic approval. Registration records, GPS, pickup codes and finance checks are simulated; the Python FMCSA lookup is unchanged. [Browser demo source](https://github.com/dondavidlawrence/dondavidlawrence.github.io/blob/main/carrier-safety-demo.html).
+
 ![Carrier safety demo screenshot: fictional Example Haulers sample, out-of-service rates and review flags.](docs/live-demo-screenshot-2026-12-22.jpg)
 
 *Screenshot of the fictional browser demo; not a live lookup or actual carrier safety rating.*
